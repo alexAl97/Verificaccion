@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/COMANDOS.md" />
+  </Folder>
+  <Project Path="ClientesPromociones.Api/ClientesPromociones.Api.csproj" />
+  <Project Path="ClientesPromociones.Tests/ClientesPromociones.Tests.csproj" />
+</Solution>
